@@ -4,4 +4,4 @@ Welcome to the b-plus-tree wiki!
 
 * [Properties of the B-tree](https://github.com/romz-pl/b-plus-tree/wiki/Properties-of-the-B-tree)
 
-* References
+* [References](https://github.com/romz-pl/b-plus-tree/wiki/References)
