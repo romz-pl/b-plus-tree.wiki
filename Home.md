@@ -1,4 +1,4 @@
-Welcome to the b-plus-tree wiki!
+# Welcome to the b-plus-tree wiki!
 
 * [Definition of the B-tree](https://github.com/romz-pl/b-plus-tree/wiki/Definition-of-the-B-tree)
 
