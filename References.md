@@ -24,6 +24,8 @@
  * R. ORLANDIC, H.M. MAHMOUD _"STORAGE OVERHEAD OF O-TREES, B-TREES AND PREFIX B-TREES: A COMPARATIVE ANALYSIS"_, International
 Journal of Foundations of Computer Science, [PDF](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.133.9412&rep=rep1&type=pdf)
 
+ * G. Graefe, _"Sorting And Indexing With Partitioned B-Trees "_, Proceedings of the 2003 CIDR Conference, [PDF](https://database.cs.wisc.edu/cidr/cidr2003/program/p1.pdf)
+
  * G. Graefe, _"Write-Optimized B-Trees "_, Proceedings of the 30th VLDB Conference, 2004, [PDF](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.90.4825&rep=rep1&type=pdf)
  
  * G. Graefe, _"A Survey of B-Tree Logging and Recovery Technique"_, ACM Transactions on Database Systems, Vol. 35, No. 3, Article 16, 2012, [PDF](https://people.eecs.berkeley.edu/~kubitron/cs262/handouts/papers/a1-graefe.pdf)
@@ -40,4 +42,12 @@ pp. 211-222, Year 1982, [PDF](https://www.computer.org/csdl/trans/ts/1982/03/017
  * M.K. Aguilera, W. Golab, M.A. Shah, _"A Practical Scalable Distributed B-Tree"_, VLDB, Year 2008, [PDF](https://pdfs.semanticscholar.org/3d4a/f9523014bc15c4b3cb00d9398813ce461cf9.pdf)
 
  * J. Jannink, _"Implementing Deletion in B+-trees"_, Stanford University report, 1995, [PDF](http://ilpubs.stanford.edu:8090/85/1/1995-19.pdf)
+
+ * T. Johnson, D. Shasha, _"B-trees with inserts and deletes: Why free-at-empty is better than merge-at-half"_, Journal of Computer and System Sciences, Volume 47, Issue 1, Pages 45-76, 1993, [PDF](https://www.sciencedirect.com/science/article/pii/002200009390020W)
+
+  * A. Braginsky, E. Petrank, _"A Lock-Free B+tree"_, SPAA, June 25–27, 2012, [PDF](http://www.cs.technion.ac.il/~anastas/lfbtree-spaa.pdf)
+
+  * A. Sultana, _"Concurrent B-trees Using Lock-free Techniques"_, Master Thesis, 2007, [PDF](http://mspace.lib.umanitoba.ca/bitstream/handle/1993/21050/Sultana_Concurrent_B-trees.pdf)
+
+  * A. Sultana, H.A. Cameron, P.C.J. Graham, _"Concurrent B-trees with Lock-free Techniques"_, Concordia University report, 2011, [PDF](http://www.cs.umanitoba.ca/~hacamero/Research/BtreeTechrpt2011.pdf)
 
