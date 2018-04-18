@@ -39,5 +39,5 @@ pp. 211-222, Year 1982, [PDF](https://www.computer.org/csdl/trans/ts/1982/03/017
 
  * M.K. Aguilera, W. Golab, M.A. Shah, _"A Practical Scalable Distributed B-Tree"_, VLDB, Year 2008, [PDF](https://pdfs.semanticscholar.org/3d4a/f9523014bc15c4b3cb00d9398813ce461cf9.pdf)
 
- * J. Jannink, _"Implementing Deletion in B+-trees"_, Stanford University report, 1997, [PDF](http://ilpubs.stanford.edu:8090/85/1/1995-19.pdf)
+ * J. Jannink, _"Implementing Deletion in B+-trees"_, Stanford University report, 1995, [PDF](http://ilpubs.stanford.edu:8090/85/1/1995-19.pdf)
 
