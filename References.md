@@ -51,3 +51,5 @@ pp. 211-222, Year 1982, [PDF](https://www.computer.org/csdl/trans/ts/1982/03/017
 
   * A. Sultana, H.A. Cameron, P.C.J. Graham, _"Concurrent B-trees with Lock-free Techniques"_, Concordia University report, 2011, [PDF](http://www.cs.umanitoba.ca/~hacamero/Research/BtreeTechrpt2011.pdf)
 
+  * S. Sen, R.E. Tarjan, _"Deletion Without Rebalancing in Multiway Search Trees"_, [PDF](http://sidsen.azurewebsites.net//papers/relaxed-b-tree-tods.pdf)
+
